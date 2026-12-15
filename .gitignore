@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+students.db
+logs/
+.env
+.pytest_cache/

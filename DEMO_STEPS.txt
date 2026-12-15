@@ -1,0 +1,14 @@
+CAPSTONE DEMO STEPS
+
+1. Open terminal in this folder.
+2. Run: python -m pip install -r requirements.txt
+3. Run: python app.py
+4. Open http://127.0.0.1:5000/ in browser.
+5. In Postman, add header X-API-Key = my-secret-key.
+6. POST /students with JSON:
+   {"name":"Menaka","email":"menaka@example.com","course":"Python"}
+7. GET /students and copy the returned student ID.
+8. PUT /students/<ID> with JSON: {"course":"Flask"}
+9. GET /students/<ID> to show the updated record.
+10. DELETE /students/<ID>.
+11. Show README.md, tests, and logs/app.log.
